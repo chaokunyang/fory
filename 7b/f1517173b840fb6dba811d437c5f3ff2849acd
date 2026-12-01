@@ -1,0 +1,94 @@
+benchmarks/rust/xlang/src/lib.rs
+  h_e94f2b5704cbef 39,61-65,84-131,275-293
+benchmarks/rust/xlang/src/serializers/fory.rs
+  h_e94f2b5704cbef 42-47
+rust/fory-core/src/context.rs
+  h_e94f2b5704cbef 24,27,30-31,249-259,263-273,275-277,279-280,282-283,285-319,360,364,378,600-948,957,963,987-991
+rust/fory-core/src/fory.rs
+  h_e94f2b5704cbef 26-29,1006-1011,1203-1205,1211-1216,1226-1236,1238
+rust/fory-core/src/meta/mod.rs
+  h_e94f2b5704cbef 27
+rust/fory-core/src/meta/type_meta.rs
+  h_e94f2b5704cbef 26-28,33-34,43,45,51,53,95-96,115-123,143,145-148,150,155,157-160,314,376,614,616,621-623,935-948,955,976-1000,1019,1026-1030,1034-1044,1091,1107,1116-1139,1210-1217,1219-1232,1234-1243,1248-1249,1253-1256,1267-1268,1272-1281,1286-1288,1295-1296,1298-1308,1316,1318,1322-1323,1326-1344,1347-1357,1360,1362-1363,1365,1707,1731,1759
+rust/fory-core/src/resolver/meta_resolver.rs
+  h_e94f2b5704cbef 21-22,32,34-37,41-51,75-79,92,98,100,104-117,119-129,131-132,134-141,143-145,147-154,159-161,163-167,378-723,747-766,771-773,777-793,798-800,803-804,833-854,915,919-920,1057,1072,1398,1415,1509,1762,1790,1819,1851,1879,1919,1931
+rust/fory-core/src/resolver/ref_resolver.rs
+  h_e94f2b5704cbef 129,420-429,432,434
+rust/fory-core/src/resolver/type_resolver.rs
+  h_e94f2b5704cbef 21,24,26,31,33-34,40-114,141,282,284,288-289,305-311,320,322,335,339,345,347,361-370,391-395,430,432,441-442,448-463,467,472,484,486,490,496-558,704,706,735,766,808,810,846,902-904,930,932-938,953-954,1026-1079,1081-1170,1173,1178,1181-1182,1185,1190,1197-1198,1204,1209,1216-1217,1220,1232-1233,1236,1344-1346,1354,1523-1527,1532,1614,1620,1634-1635,1702-1703,1705-1714,1726-1727
+rust/fory-core/src/serializer/arc.rs
+  h_e94f2b5704cbef 137,251-255,274-275
+rust/fory-core/src/serializer/array.rs
+  h_e94f2b5704cbef 31,244-250
+rust/fory-core/src/serializer/box_.rs
+  h_e94f2b5704cbef 133-137,158-159
+rust/fory-core/src/serializer/codec.rs
+  h_e94f2b5704cbef 151,155-162,175-176,186-204,206-207,707-713,744-745,1083-1089,1110-1111,2212-2217
+rust/fory-core/src/serializer/collection.rs
+  h_e94f2b5704cbef 28,732,734-737,743-756,759,767,929,931-934,940-954,956,964
+rust/fory-core/src/serializer/core.rs
+  h_e94f2b5704cbef 139-141,154-155,162-176,215-219,256,268-270,273-275,283-308,310-359,370-372,385,394-402,404-406
+rust/fory-core/src/serializer/enum_.rs
+  h_e94f2b5704cbef 22,30,51-52,84-85
+rust/fory-core/src/serializer/mod.rs
+  h_e94f2b5704cbef 108-114,141-142,343-356,417-423
+rust/fory-core/src/serializer/mutex.rs
+  h_e94f2b5704cbef 142-146,167-168
+rust/fory-core/src/serializer/rc.rs
+  h_e94f2b5704cbef 136,250-254,273-274
+rust/fory-core/src/serializer/refcell.rs
+  h_e94f2b5704cbef 134-138,159-160
+rust/fory-core/src/serializer/skip.rs
+  h_e94f2b5704cbef 162-165,172,177,179,185,190,192-195,197-206,209-212,216-217,221-226,228-231,234-243,245,255-256,264-276,359-361,443-445,470-472,505-507,517-519,593,652,686,688-691,700,831,836,841,846
+rust/fory-core/src/serializer/struct_.rs
+  h_e94f2b5704cbef 20,25,30,34,49,51-52,55,57-58,61-62,64-69,71-84,86-88,90-98
+rust/fory-core/src/serializer/tuple.rs
+  h_e94f2b5704cbef 250
+rust/fory-core/src/serializer/util.rs
+  h_e94f2b5704cbef 23-25,47-53,66
+rust/fory-core/src/serializer/weak.rs
+  h_e94f2b5704cbef 101-108,256-260,397-401,420-421,667-671,809-813,832-833
+rust/fory-core/src/type_id.rs
+  h_e94f2b5704cbef 52-60,62,64,66,68-88,130,133,135,137,188-196,203,207-227,394,400,413,415,417,428-429,431,433,435,437-439,445,451-454,491-523,539,544
+rust/fory-derive/src/object/derive_enum.rs
+  h_e94f2b5704cbef 682-683,750-752
+rust/fory-derive/src/object/misc.rs
+  h_e94f2b5704cbef 43
+rust/fory-derive/src/object/read.rs
+  h_e94f2b5704cbef 245-246,248-249,280-283,447,450,461-463,467-468,471-472,489,497
+rust/fory-derive/src/object/serializer.rs
+  h_e94f2b5704cbef 100-101,118-119,141-157,183-184,198-216,232,288-289,360-361
+rust/fory-derive/src/object/util.rs
+  h_e94f2b5704cbef 617
+rust/tests/tests/compatible/test_struct.rs
+  h_e94f2b5704cbef 299-301,1495,1497,1500,1502-1503,1505,1621,1806-1822,1841-1854,1902-1915
+rust/tests/tests/compatible/test_struct_enum.rs
+  h_e94f2b5704cbef 183-185
+rust/tests/tests/test_cross_language.rs
+  h_e94f2b5704cbef 149,168
+rust/tests/tests/test_decimal.rs
+  h_e94f2b5704cbef 19,25,43,82,90,102,111
+rust/tests/tests/test_external_type.rs
+  h_e94f2b5704cbef 1219-1222,2224-2228,2230-2235
+rust/tests/tests/test_fory.rs
+  h_e94f2b5704cbef 257,262,269,275-280,282-283,286-287
+rust/tests/tests/test_fory_2_0.rs
+  h_e94f2b5704cbef 1-897
+rust/tests/tests/test_marker.rs
+  h_e94f2b5704cbef 117,120-121,124,127-128
+rust/tests/tests/test_meta.rs
+  h_e94f2b5704cbef 24
+rust/tests/tests/test_simple_struct.rs
+  h_e94f2b5704cbef 111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7bf1517173b840fb6dba811d437c5f3ff2849acd",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

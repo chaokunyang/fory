@@ -1,0 +1,126 @@
+benchmarks/java/src/main/java/org/apache/fory/benchmark/UserTypeDeserializeSuite.java
+  h_e94f2b5704cbef 72-84
+benchmarks/java/src/main/java/org/apache/fory/benchmark/UserTypeSerializeSuite.java
+  h_e94f2b5704cbef 75-89
+benchmarks/java/src/main/java/org/apache/fory/benchmark/XlangBenchmark.java
+  h_e94f2b5704cbef 76-77,90,94,128-129,141,145,184-186,372-382,485-495
+benchmarks/java/src/main/java/org/apache/fory/benchmark/state/ForyState.java
+  h_e94f2b5704cbef 179-207
+docs/security/deserialization.md
+  h_e94f2b5704cbef 126-139,750-759
+docs/specification/java_serialization_spec.md
+  h_e94f2b5704cbef 65,68-70,73,394,396,398-406,409,411-419,422-423,478-489
+docs/specification/xlang_implementation_guide.md
+  h_e94f2b5704cbef 1208-1239
+docs/specification/xlang_serialization_spec.md
+  h_e94f2b5704cbef 440-450,454-514,518-521,525-530,534-541,571-574,579-580,706-716,722-727,729,732-733,736,739,741-745,747-750,821,824,826-831,835,837,839,847,849-853,858-863,895-902,904,1542,1838,1853-1855,1888-1890,1894-1896,1921-1923,1950,1956,1964
+java/fory-annotation-processor/src/main/java/org/apache/fory/annotation/processing/StaticSerializerSourceWriter.java
+  h_e94f2b5704cbef 208-211
+java/fory-core/src/main/java/org/apache/fory/BaseFory.java
+  h_e94f2b5704cbef 28,238-245
+java/fory-core/src/main/java/org/apache/fory/Fory.java
+  h_e94f2b5704cbef 54,65,67,75-76,94-95,98,110,147-148,473-517,607-642,645-678,680-691,701-712
+java/fory-core/src/main/java/org/apache/fory/ThreadLocalFory.java
+  h_e94f2b5704cbef 36,150-169
+java/fory-core/src/main/java/org/apache/fory/builder/BaseObjectCodecBuilder.java
+  h_e94f2b5704cbef 133,137,144,149,157,183-184,940-944,1011,1142-1151,1162,1253-1266,2305,2307-2308,2312,2314-2316,2318,2323-2336,2365-2366,2374,2397-2408,2459-2485,2567-2568,2577,2772-2774,2785,2840-2842,3305-3315,3322,3327-3374
+java/fory-core/src/main/java/org/apache/fory/builder/CompatibleCodecBuilder.java
+  h_e94f2b5704cbef 520-524
+java/fory-core/src/main/java/org/apache/fory/builder/ObjectCodecBuilder.java
+  h_e94f2b5704cbef 109-110,947-965
+java/fory-core/src/main/java/org/apache/fory/config/Config.java
+  h_e94f2b5704cbef 62,104,286-294,390-391,442
+java/fory-core/src/main/java/org/apache/fory/config/ForyBuilder.java
+  h_e94f2b5704cbef 94,713
+java/fory-core/src/main/java/org/apache/fory/meta/ClassSpec.java
+  h_e94f2b5704cbef 23,36-37,47-48,53,57-60,67-68,73,83-100,107-120
+java/fory-core/src/main/java/org/apache/fory/meta/FieldTypes.java
+  h_e94f2b5704cbef 57,208-210,228-237,242,383-385,568-569,1387-1398
+java/fory-core/src/main/java/org/apache/fory/meta/NativeTypeDefDecoder.java
+  h_e94f2b5704cbef 131,135,140-145,149-163,165,175-176,180-182,198-199,204-206,222,232-233,238-240,248,266-267,275-276,287,291-293,299-300,308,312,316,318,320,322,324-329
+java/fory-core/src/main/java/org/apache/fory/meta/NativeTypeDefEncoder.java
+  h_e94f2b5704cbef 63-72,74,141-148,150-153,158-165,170-171,175-177,185,192-193,204,209-213,220,292,296,300,302,304,306,308,310-315
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDef.java
+  h_e94f2b5704cbef 28-29,41,78-79,153-154,183-190,192,196-205,213,217-283,538-581,599-630,714-716,740-742,767-768,777-779
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDefDecoder.java
+  h_e94f2b5704cbef 29,31-32,36,70,73-76,78,88-99,109-115,121-123,125-127,134-139,141-144,148-150,173-174,176-178,188-196,201-208,210-214,217,221-222,225
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDefEncoder.java
+  h_e94f2b5704cbef 69,72-73,80-85,178-179,184-185,196-198,206,208-210,213,215-219,221,223,225,227,232-234,239-248,253,256-257,260,262,264
+java/fory-core/src/main/java/org/apache/fory/pool/ThreadPoolFory.java
+  h_e94f2b5704cbef 38,278-317
+java/fory-core/src/main/java/org/apache/fory/resolver/ClassResolver.java
+  h_e94f2b5704cbef 391-428,584-593,661,663,792-794,796,800,804,809,818-834,957,1014-1025,1027-1028,1063-1066,1074-1077,1084-1087,1096,1426-1433,1435-1436,1440,1442,1445-1452,1454,1463-1464,1832-1833,1842,2001-2043,2120,2145,2149-2150,2152,2162-2168,2170-2171,2181-2182,2184,2186,2190-2191,2193,2222-2223,2225,2246-2287,2351,2353-2360,2473-2474,2476-2477,2573-2575
+java/fory-core/src/main/java/org/apache/fory/resolver/SharedRegistry.java
+  h_e94f2b5704cbef 63-64,256-260
+java/fory-core/src/main/java/org/apache/fory/resolver/TypeInfo.java
+  h_e94f2b5704cbef 39-50,55-56,60-61,64-66,68-70,79-96,102,116,121-124,133-148,152-154,167,171,176-192,199,203-221,224,237,249-264
+java/fory-core/src/main/java/org/apache/fory/resolver/TypeResolver.java
+  h_e94f2b5704cbef 28-29,34,71-72,96,111,137-156,545,550-555,563-565,570,583,597-598,603,680,682-683,695-705,710,719,740-783,786-814,819-820,822-823,825-826,828-835,837-838,845,847,866-867,870,873,879-889,891,894-895,901,903-904,916-917,921-923,927,929-930,937-947,952,961,977,981-1142,1147-1153,1158-1189,1224-1286,1293-1294,1296,1302-1307,1310-1311,1321-1350,1352-1355,1357-1359,1361-1501,1503-1551,1553-1557,1561-1562,1565-1812,1817-1819,1831-1833,1843-1855,1896-1941,2076-2078,2083-2085,2196-2203,2211-2218,2224,2229,2232-2235,2238-2243,2259,2370,2374-2376,2381,2386-2409,2675-2708,2725-2729,2744-2746,3062,3064-3066,3331-3335,3347-3350
+java/fory-core/src/main/java/org/apache/fory/resolver/XtypeResolver.java
+  h_e94f2b5704cbef 80,93,147,179-188,255,258,263,275-276,307,321,325-332,341-344,402-403,427-434,454-456,482-489,506-509,516-517,559-574,592-596,704,711-714,717-718,724,730,932-937,944-1005,1012-1033,1356,1445-1467,1506,1537-1538,1613-1615,1638
+java/fory-core/src/main/java/org/apache/fory/serializer/AbstractObjectSerializer.java
+  h_e94f2b5704cbef 24,26-29,39,65,171-177,208-224,227-228,230-232,234,237-238,240-241,243-244,246,248-330,332-333,354-373,682-692,697,708,714
+java/fory-core/src/main/java/org/apache/fory/serializer/ArraySerializers.java
+  h_e94f2b5704cbef 37,172-176,513-516,651-654,734-738
+java/fory-core/src/main/java/org/apache/fory/serializer/FieldGroups.java
+  h_e94f2b5704cbef 24,194-196,274,276-283
+java/fory-core/src/main/java/org/apache/fory/serializer/ObjectSerializer.java
+  h_e94f2b5704cbef 96-97,106
+java/fory-core/src/main/java/org/apache/fory/serializer/ObjectStreamSerializer.java
+  h_e94f2b5704cbef 909
+java/fory-core/src/main/java/org/apache/fory/serializer/StaticGeneratedStructSerializer.java
+  h_e94f2b5704cbef 89,170-173,179,608,610-611
+java/fory-core/src/main/java/org/apache/fory/serializer/UnionSerializer.java
+  h_e94f2b5704cbef 38,181,185-205,286-290,356,358-372,380-381,590-593
+java/fory-core/src/main/java/org/apache/fory/serializer/UnknownClassSerializers.java
+  h_e94f2b5704cbef 144-147,152-155,158,160,168-170
+java/fory-core/src/main/java/org/apache/fory/serializer/collection/CollectionLikeSerializer.java
+  h_e94f2b5704cbef 643-644,665-670,676,743-749,752-767,771-779,783-800
+java/fory-core/src/main/java/org/apache/fory/serializer/collection/CollectionSerializers.java
+  h_e94f2b5704cbef 24,52,74,213-222,526,558,565-598
+java/fory-core/src/main/java/org/apache/fory/serializer/collection/MapLikeSerializer.java
+  h_e94f2b5704cbef 39,660-662,705-707,715-750,880-885,890-895
+java/fory-core/src/main/java/org/apache/fory/serializer/struct/Fingerprint.java
+  h_e94f2b5704cbef 227
+java/fory-core/src/main/java/org/apache/fory/type/Types.java
+  h_e94f2b5704cbef 112,115-116,118-125,127-128,130-134,136-137,139-140,142-143,145-146,148-149,151-152,155,160,166,172,175,178,185,188,191,194,197,200,203,206,209,212,215,218,221,224,227,234-239,253-279,282-286,293-312,315,317,322,327,336
+java/fory-core/src/test/java/org/apache/fory/Fory20UnregisteredTest.java
+  h_e94f2b5704cbef 1-648
+java/fory-core/src/test/java/org/apache/fory/ForyCopyTest.java
+  h_e94f2b5704cbef 207-208,219-222
+java/fory-core/src/test/java/org/apache/fory/ForyTest.java
+  h_e94f2b5704cbef 537-543
+java/fory-core/src/test/java/org/apache/fory/meta/NativeTypeDefEncoderTest.java
+  h_e94f2b5704cbef 578,589-608,621,645-647
+java/fory-core/src/test/java/org/apache/fory/meta/TypeDefEncoderTest.java
+  h_e94f2b5704cbef 583,695,835,851,869,898,911
+java/fory-core/src/test/java/org/apache/fory/resolver/ClassResolverTest.java
+  h_e94f2b5704cbef 215-216,832,1524,1921,1925,1929
+java/fory-core/src/test/java/org/apache/fory/resolver/TypeInfoTest.java
+  h_e94f2b5704cbef 82-83,115-116,119
+java/fory-core/src/test/java/org/apache/fory/serializer/ObjectStreamSerializerTest.java
+  h_e94f2b5704cbef 1760
+java/fory-core/src/test/java/org/apache/fory/xlang/XlangTestBase.java
+  h_e94f2b5704cbef 307
+kotlin/fory-kotlin/src/main/kotlin/org/apache/fory/kotlin/ForyExtensions.kt
+  h_e94f2b5704cbef 25-26,29-46
+kotlin/fory-kotlin/src/test/kotlin/org/apache/fory/serializer/kotlin/GenericDataClassTest.kt
+  h_e94f2b5704cbef 23,128-152
+scala/fory-scala/src/main/scala-3/org/apache/fory/scala/ForyExtensions.scala
+  h_e94f2b5704cbef 23,28-33
+scala/fory-scala/src/test/scala-3/org/apache/fory/serializer/scala/ForySerializerDerivationTest.scala
+  h_e94f2b5704cbef 40,753-766
+scala/fory-scala/src/test/scala/org/apache/fory/serializer/scala/ScalaSecurityTest.scala
+  h_e94f2b5704cbef 55,57,59,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c3e74414727a79f9ccb21037edeff727dd87c326",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

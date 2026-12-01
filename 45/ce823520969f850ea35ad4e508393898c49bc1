@@ -1,0 +1,64 @@
+benchmarks/dart/bin/benchmark_runner.dart
+  h_e94f2b5704cbef 111-114,123-124,335,350
+benchmarks/dart/lib/src/models.dart
+  h_e94f2b5704cbef 603-612
+benchmarks/dart/lib/src/workloads.dart
+  h_e94f2b5704cbef 45,58,284-335,358-373
+benchmarks/dart/pubspec.yaml
+  h_e94f2b5704cbef 40-42
+benchmarks/dart/test/benchmark_models_test.dart
+  h_e94f2b5704cbef 58,67-68,72,74-75
+dart/packages/fory-test/test/fory_2_0_test.dart
+  h_e94f2b5704cbef 1-570
+dart/packages/fory/lib/src/codegen/fory_generator.dart
+  h_e94f2b5704cbef 1954-1955,3079,3094-3101,3104-3113,3135-3162,3169-3180,3520,3590-3592,3606,3608,4281,4384,5585,5683,5858-5859
+dart/packages/fory/lib/src/codegen/generated_registry.dart
+  h_e94f2b5704cbef 27-47,57,67
+dart/packages/fory/lib/src/codegen/generated_support.dart
+  h_e94f2b5704cbef 111-154,156,164-165,213-245,249,251,254,262,266,276,288,292
+dart/packages/fory/lib/src/context/read_context.dart
+  h_e94f2b5704cbef 29,56,160-164,278-288,302-305,342-347,349,352-357,383-386,395,426-437,450-473,484,491,499,509,558,567,579,592-597,614-623
+dart/packages/fory/lib/src/fory.dart
+  h_e94f2b5704cbef 47-51,135-137,141,159-161,165,178-180,182-184,189,208-209,214-216,238,253-258,261-266,282-287,310-314,347,350
+dart/packages/fory/lib/src/meta/meta_string.dart
+  h_e94f2b5704cbef 34-36,66-69,72-76,100-104,107-111,114-118,130-133,136-139,142,145,249,262,560
+dart/packages/fory/lib/src/meta/type_def.dart
+  h_e94f2b5704cbef 23,26-27,30-34,41-45
+dart/packages/fory/lib/src/meta/type_ids.dart
+  h_e94f2b5704cbef 46-78,105
+dart/packages/fory/lib/src/meta/type_meta.dart
+  h_e94f2b5704cbef 26,45-47,58-110,182-183,187,190-192,194-195,200,206-207,209,221,228,230,245,248-256,259,268,274,293
+dart/packages/fory/lib/src/resolver/type_resolver.dart
+  h_e94f2b5704cbef 43,61,63,67,70-71,74,76,78,82,86-87,90,93-119,135,142,144,158,166-167,170-172,179-188,195-316,320,329,351,458-463,549-551,580,605-671,681,685,692,723,735,739,741-747,752,758-759,767,774-782,786,1033-1076,1168,1173,1202-1204,1229-1233,1235-1239,1241-1245,1247-1248,1250-1254,1262,1264,1281-1359,1368-1375,1381,1390,1394-1406,1412-1421,1426,1432,1441-1443,1445,1448-1452,1454-1455,1474,1477,1483-1506,1510-1511,1515,1520-1524,1534-1535,1542-1543,1545,1550,1555-1558,1564-1582,1585-1588,1591,1596,1681,1683,1688-1689,1691-1695,1697-1701,1703-1707,1709-1713,1719-1733,1748-1749,1752-1774,1779-1785,1790-1816,1818,1821-1826,1829-1894,1896,1900-1924,1926-1969,1985,1987-1993,1995-1996,2012-2013,2015-2016,2018-2025,2036-2037,2043,2049-2052,2054-2055,2057-2059,2063-2156,2158-2167,2170-2181,2183-2206,2208-2219,2221-2258,2260,2263-2330,2335-2336,2338-2357,2460-2462,2464-2466,2613,2802,2806,2809-2830,2837-2844,2851-2855,2871-2875
+dart/packages/fory/lib/src/serializer/collection_serializers.dart
+  h_e94f2b5704cbef 83,95-100,115,141-146,155,236,239,241,356,358-362,432,434-438,1124,1129,1137,1142,1149-1151,1161,1166,1182,1190-1192,1210,1215,1228,1238,1249-1255,1264-1266,1281,1290-1295,1303-1304,1306-1314,1316,1319,1321
+dart/packages/fory/lib/src/serializer/map_serializers.dart
+  h_e94f2b5704cbef 242,251,265,272,276,287-293,300,319-330,359,366,375,382,501-503,516,519-524,531-533,546,549-554,566,569-574,576,579-581,590,593-598,602-604,613
+dart/packages/fory/lib/src/serializer/serializer_support.dart
+  h_e94f2b5704cbef 200,203,205,235,266,269,271,286,289,291,307,316,321,323,325
+dart/packages/fory/lib/src/serializer/struct_serializer.dart
+  h_e94f2b5704cbef 131-153,418,420,424
+dart/packages/fory/lib/src/util/hash_util.dart
+  h_e94f2b5704cbef 145-147,160-161,168-171,181-183,188-222,231-237,276-277,279,283-284,288-289
+dart/packages/fory/test/decimal_serializer_test.dart
+  h_e94f2b5704cbef 44,221,228
+dart/packages/fory/test/runtime_validation_test.dart
+  h_e94f2b5704cbef 282,286,295-306,407
+dart/packages/fory/test/string_serializer_test.dart
+  h_e94f2b5704cbef 348
+dart/packages/fory/test/time_serializer_test.dart
+  h_e94f2b5704cbef 32,40,49,129
+dart/packages/fory/test/xlang_protocol_test.dart
+  h_e94f2b5704cbef 299-300,302-303,307-309,311,326,571,628,672,675,685,694,699,802,832,868,1500,1507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "45ce823520969f850ea35ad4e508393898c49bc1",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

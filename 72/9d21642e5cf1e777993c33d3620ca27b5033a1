@@ -1,0 +1,18 @@
+java/fory-core/src/main/java/org/apache/fory/Fory.java
+  h_e94f2b5704cbef 111,319-320,324-328,617-634
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDef.java
+  h_e94f2b5704cbef 117-127,129
+java/fory-core/src/main/java/org/apache/fory/resolver/TypeResolver.java
+  h_e94f2b5704cbef 172,197,1318-1321,1327-1332,1334-1347,1349-1364,1372-1379,1471-1473,1483-1485,1487-1497,1507,1861
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "729d21642e5cf1e777993c33d3620ca27b5033a1",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

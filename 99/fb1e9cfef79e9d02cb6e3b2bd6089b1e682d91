@@ -1,0 +1,66 @@
+cpp/fory/serialization/xlang_test_main.cc
+  h_e94f2b5704cbef 956,1050-1052,1591-1604
+csharp/tests/Fory.XlangPeer/Program.cs
+  h_e94f2b5704cbef 199-200,481-486
+dart/packages/fory-test/test/cross_lang_test/xlang_test_main.dart
+  h_e94f2b5704cbef 504-510
+go/fory/field_info.go
+  h_e94f2b5704cbef 1000-1008,1025-1027
+go/fory/field_spec.go
+  h_e94f2b5704cbef 1175-1177,1730-1734,1745
+go/fory/tests/xlang/xlang_test_main.go
+  h_e94f2b5704cbef 773-788,2951-2952
+go/fory/type_resolver.go
+  h_e94f2b5704cbef 1091-1093
+java/fory-core/src/main/java/org/apache/fory/builder/BaseObjectCodecBuilder.java
+  h_e94f2b5704cbef 158,1265-1267
+java/fory-core/src/main/java/org/apache/fory/meta/FieldTypes.java
+  h_e94f2b5704cbef 68,81-83,223-224,357,800-804
+java/fory-core/src/main/java/org/apache/fory/resolver/XtypeResolver.java
+  h_e94f2b5704cbef 138,693,750-751,782-785,967-993
+java/fory-core/src/main/java/org/apache/fory/type/Descriptor.java
+  h_e94f2b5704cbef 25,30,230,435,525-552
+java/fory-core/src/test/java/org/apache/fory/xlang/CPPXlangTest.java
+  h_e94f2b5704cbef 179-188
+java/fory-core/src/test/java/org/apache/fory/xlang/CSharpXlangTest.java
+  h_e94f2b5704cbef 179-188
+java/fory-core/src/test/java/org/apache/fory/xlang/DartXlangTest.java
+  h_e94f2b5704cbef 269-278
+java/fory-core/src/test/java/org/apache/fory/xlang/GoXlangTest.java
+  h_e94f2b5704cbef 143-152
+java/fory-core/src/test/java/org/apache/fory/xlang/JavaScriptXlangTest.java
+  h_e94f2b5704cbef 301-310
+java/fory-core/src/test/java/org/apache/fory/xlang/PythonXlangTest.java
+  h_e94f2b5704cbef 209-220
+java/fory-core/src/test/java/org/apache/fory/xlang/RustXlangTest.java
+  h_e94f2b5704cbef 154-163
+java/fory-core/src/test/java/org/apache/fory/xlang/ScalaXlangTest.java
+  h_e94f2b5704cbef 258-267
+java/fory-core/src/test/java/org/apache/fory/xlang/SwiftXlangTest.java
+  h_e94f2b5704cbef 231-240
+java/fory-core/src/test/java/org/apache/fory/xlang/XlangTestBase.java
+  h_e94f2b5704cbef 763-832
+javascript/test/crossLanguage.test.ts
+  h_e94f2b5704cbef 367-396
+python/pyfory/tests/test_cross_language.py
+  h_e94f2b5704cbef 679,699-700
+python/pyfory/tests/xlang_test_main.py
+  h_e94f2b5704cbef 536-573
+rust/tests/tests/test_cross_language.rs
+  h_e94f2b5704cbef 483-520
+scala/fory-scala/src/test/scala-3/org/apache/fory/serializer/scala/ScalaXlangPeer.scala
+  h_e94f2b5704cbef 382-385
+swift/Tests/ForyXlangTests/main.swift
+  h_e94f2b5704cbef 708-712,1196-1197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "99fb1e9cfef79e9d02cb6e3b2bd6089b1e682d91",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

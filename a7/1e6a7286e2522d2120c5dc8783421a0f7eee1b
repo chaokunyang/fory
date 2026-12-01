@@ -1,0 +1,22 @@
+compiler/fory_compiler/generators/cpp.py
+  h_e94f2b5704cbef 2093,2102
+compiler/fory_compiler/generators/dart.py
+  h_e94f2b5704cbef 1206
+compiler/fory_compiler/generators/go.py
+  h_e94f2b5704cbef 693,697,702-704,838,842,847-849
+compiler/fory_compiler/generators/java.py
+  h_e94f2b5704cbef 1031,1035,1039
+compiler/fory_compiler/tests/test_fory_2_0_codegen.py
+  h_e94f2b5704cbef 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a71e6a7286e2522d2120c5dc8783421a0f7eee1b",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

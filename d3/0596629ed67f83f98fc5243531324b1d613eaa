@@ -1,0 +1,20 @@
+benchmarks/python/benchmark.py
+  h_e94f2b5704cbef 60-62,323-331,381-383,391-393,414-416,594-596,618-622,697-699,746-747,750-751,868-872,885-887,910-914,926-928,944-946,966-968,1026-1028,1031-1036,1054-1059
+cpp/fory/serialization/context.h
+  h_e94f2b5704cbef 273,291-292
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDef.java
+  h_e94f2b5704cbef 273-276,278-281,283,608-611,613,620
+java/fory-core/src/main/java/org/apache/fory/resolver/TypeResolver.java
+  h_e94f2b5704cbef 681-724,797-799
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d30596629ed67f83f98fc5243531324b1d613eaa",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+MODULE.bazel
+  h_e94f2b5704cbef 20
+benchmarks/cpp/CMakeLists.txt
+  h_e94f2b5704cbef 25
+benchmarks/go/go.mod
+  h_e94f2b5704cbef 23
+benchmarks/java/pom.xml
+  h_e94f2b5704cbef 29
+benchmarks/java25/pom.xml
+  h_e94f2b5704cbef 29
+benchmarks/kotlin/gradle.properties
+  h_e94f2b5704cbef 18
+benchmarks/rust/Cargo.toml
+  h_e94f2b5704cbef 23
+benchmarks/scala/build.sbt
+  h_e94f2b5704cbef 30
+compiler/fory_compiler/__init__.py
+  h_e94f2b5704cbef 20
+compiler/pyproject.toml
+  h_e94f2b5704cbef 27
+cpp/CMakeLists.txt
+  h_e94f2b5704cbef 21
+csharp/Directory.Build.props
+  h_e94f2b5704cbef 23
+dart/CHANGELOG.md
+  h_e94f2b5704cbef 20
+dart/packages/fory-test/pubspec.yaml
+  h_e94f2b5704cbef 20,29
+dart/packages/fory/CHANGELOG.md
+  h_e94f2b5704cbef 20
+dart/packages/fory/pubspec.yaml
+  h_e94f2b5704cbef 20
+dart/pubspec.yaml
+  h_e94f2b5704cbef 20,28
+integration_tests/android_tests/README.md
+  h_e94f2b5704cbef 14-18
+integration_tests/android_tests/build.gradle
+  h_e94f2b5704cbef 102,106-110
+integration_tests/graalvm_kotlin_tests/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/graalvm_tests/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/grpc_tests/java/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/grpc_tests/kotlin/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/grpc_tests/python/pyproject.toml
+  h_e94f2b5704cbef 27
+integration_tests/grpc_tests/rust/Cargo.toml
+  h_e94f2b5704cbef 26
+integration_tests/idl_tests/cpp/CMakeLists.txt
+  h_e94f2b5704cbef 21
+integration_tests/idl_tests/dart/pubspec.yaml
+  h_e94f2b5704cbef 2
+integration_tests/idl_tests/go/go.mod
+  h_e94f2b5704cbef 22
+integration_tests/idl_tests/java/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/idl_tests/javascript/package.json
+  h_e94f2b5704cbef 3
+integration_tests/idl_tests/kotlin/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/idl_tests/python/pyproject.toml
+  h_e94f2b5704cbef 27
+integration_tests/idl_tests/rust/Cargo.lock
+  h_e94f2b5704cbef 81,89,102,143
+integration_tests/idl_tests/rust/Cargo.toml
+  h_e94f2b5704cbef 20
+integration_tests/jdk_compatibility_tests/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/jpms_tests/pom.xml
+  h_e94f2b5704cbef 28
+integration_tests/kotlin_json_corpus/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-annotation-processor/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-core/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-extensions/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-format/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-json/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-latest-jdk-tests/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-test-core/pom.xml
+  h_e94f2b5704cbef 28
+java/fory-testsuite/pom.xml
+  h_e94f2b5704cbef 28
+java/pom.xml
+  h_e94f2b5704cbef 37
+javascript/package-lock.json
+  h_e94f2b5704cbef 6088,6105
+javascript/packages/core/package.json
+  h_e94f2b5704cbef 3
+javascript/packages/hps/package.json
+  h_e94f2b5704cbef 3
+kotlin/fory-json-kotlin-ksp/pom.xml
+  h_e94f2b5704cbef 28
+kotlin/fory-json-kotlin/pom.xml
+  h_e94f2b5704cbef 28
+kotlin/fory-kotlin-ksp/pom.xml
+  h_e94f2b5704cbef 28
+kotlin/fory-kotlin-tests/pom.xml
+  h_e94f2b5704cbef 28
+kotlin/fory-kotlin/pom.xml
+  h_e94f2b5704cbef 28
+kotlin/pom.xml
+  h_e94f2b5704cbef 35
+python/pyfory/__init__.py
+  h_e94f2b5704cbef 139
+rust/Cargo.toml
+  h_e94f2b5704cbef 36,49-50
+scala/build.sbt
+  h_e94f2b5704cbef 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cba8c2c13218a041acda6150dbb0e887975a4dfa",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

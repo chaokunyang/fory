@@ -1,0 +1,64 @@
+benchmarks/java/src/main/java/org/apache/fory/benchmark/XlangBenchmark.java
+  h_e94f2b5704cbef 95-96,132-134,248-269,407,520
+cpp/fory/serialization/context.cc
+  h_e94f2b5704cbef 668-680,732-733
+cpp/fory/serialization/context.h
+  h_e94f2b5704cbef 729
+cpp/fory/serialization/fory_2_0_test.cc
+  h_e94f2b5704cbef 684-738
+cpp/fory/serialization/type_resolver.h
+  h_e94f2b5704cbef 2763-2765
+csharp/src/Fory.Generator/ForyModelGenerator.Analysis.cs
+  h_e94f2b5704cbef 1668-1683
+csharp/src/Fory.Generator/ForyModelGenerator.Emission.cs
+  h_e94f2b5704cbef 2850-2855
+csharp/src/Fory/TypeMeta.cs
+  h_e94f2b5704cbef 163-164
+csharp/tests/Fory.Tests/Fory20Tests.cs
+  h_e94f2b5704cbef 168-181,524-553
+go/fory/fory_2_0_test.go
+  h_e94f2b5704cbef 439-493
+go/fory/type_def.go
+  h_e94f2b5704cbef 338,572-574,587-592
+go/fory/type_resolver.go
+  h_e94f2b5704cbef 1876-1878,1883-1893,1947-1953,1964
+java/fory-core/src/main/java/org/apache/fory/meta/TypeDef.java
+  h_e94f2b5704cbef 468-481
+java/fory-core/src/main/java/org/apache/fory/resolver/TypeResolver.java
+  h_e94f2b5704cbef 741,880,933,1427,1435-1436,1538
+java/fory-core/src/main/java/org/apache/fory/resolver/XtypeResolver.java
+  h_e94f2b5704cbef 994-1011,1071
+java/fory-core/src/test/java/org/apache/fory/Fory20UnregisteredTest.java
+  h_e94f2b5704cbef 56-57,650-720
+java/fory-core/src/test/java/org/apache/fory/serializer/UnionSerializerTest.java
+  h_e94f2b5704cbef 215-216,226-227,290-291,293,318-323
+javascript/packages/core/lib/context.ts
+  h_e94f2b5704cbef 57
+javascript/packages/core/lib/gen/any.ts
+  h_e94f2b5704cbef 98-104
+javascript/packages/core/lib/gen/map.ts
+  h_e94f2b5704cbef 581,616,619,646,662,673,689,705,716
+javascript/packages/core/lib/typeResolver.ts
+  h_e94f2b5704cbef 38,146-149,160-178
+javascript/packages/core/lib/unknownStruct.ts
+  h_e94f2b5704cbef 63,265-268,363-367,372,383,391,397-398,407
+javascript/test/fory2.test.ts
+  h_e94f2b5704cbef 412,417,419,424-425,436,442-443,445,447-448
+python/pyfory/registry.py
+  h_e94f2b5704cbef 344,350-351,356-357,359-360,363-364,2016,2023,2056,2092,2190,2199
+python/pyfory/serialization.pyx
+  h_e94f2b5704cbef 1063,1071-1072,1078-1079,1081-1082,1085-1086
+python/pyfory/tests/test_fory_2_0.py
+  h_e94f2b5704cbef 477-478,484-503
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "82affa80896a33eb48da4644c2144345fcb7f3e9",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

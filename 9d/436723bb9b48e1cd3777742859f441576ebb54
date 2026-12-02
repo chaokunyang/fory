@@ -1,0 +1,112 @@
+benchmarks/go/benchmark_test.go
+  h_e94f2b5704cbef 26
+benchmarks/go/go.mod
+  h_e94f2b5704cbef 23,30
+ci/release.py
+  h_e94f2b5704cbef 2163,2167,2488-2520,2523-2529,2531,2533-2535,2756,2758-2769,2773,2776
+compiler/fory_compiler/generators/go.py
+  h_e94f2b5704cbef 388-389,461,1466,1468
+compiler/fory_compiler/tests/test_generated_code.py
+  h_e94f2b5704cbef 1676
+go/fory/array_primitive.go
+  h_e94f2b5704cbef 24-25
+go/fory/array_primitive_test.go
+  h_e94f2b5704cbef 23-24
+go/fory/bfloat16/bfloat16_test.go
+  h_e94f2b5704cbef 24
+go/fory/compatible_scalar.go
+  h_e94f2b5704cbef 28-29
+go/fory/compatible_scalar_test.go
+  h_e94f2b5704cbef 28
+go/fory/deserialization_hardening_test.go
+  h_e94f2b5704cbef 26-27
+go/fory/doc.go
+  h_e94f2b5704cbef 32,42,234
+go/fory/float16/float16_test.go
+  h_e94f2b5704cbef 24
+go/fory/fory_2_0_test.go
+  h_e94f2b5704cbef 25
+go/fory/go.mod
+  h_e94f2b5704cbef 18
+go/fory/meta_string_resolver.go
+  h_e94f2b5704cbef 23
+go/fory/meta_string_resolver_test.go
+  h_e94f2b5704cbef 25
+go/fory/optional_serializer.go
+  h_e94f2b5704cbef 27
+go/fory/primitive_test.go
+  h_e94f2b5704cbef 23-24
+go/fory/row/array_test.go
+  h_e94f2b5704cbef 25
+go/fory/row/datatype.go
+  h_e94f2b5704cbef 24
+go/fory/row/encoder.go
+  h_e94f2b5704cbef 26
+go/fory/row/encoder_test.go
+  h_e94f2b5704cbef 29
+go/fory/row/map_test.go
+  h_e94f2b5704cbef 24
+go/fory/row/row.go
+  h_e94f2b5704cbef 26
+go/fory/row/row_test.go
+  h_e94f2b5704cbef 27
+go/fory/row/schema_bytes.go
+  h_e94f2b5704cbef 24-25
+go/fory/row/schema_bytes_test.go
+  h_e94f2b5704cbef 24
+go/fory/row/schema_infer.go
+  h_e94f2b5704cbef 29
+go/fory/row/schema_infer_test.go
+  h_e94f2b5704cbef 25
+go/fory/row/schema_test.go
+  h_e94f2b5704cbef 23
+go/fory/row/writer.go
+  h_e94f2b5704cbef 27
+go/fory/slice_primitive.go
+  h_e94f2b5704cbef 25-26
+go/fory/slice_primitive_test.go
+  h_e94f2b5704cbef 25-26
+go/fory/struct_test.go
+  h_e94f2b5704cbef 25-27
+go/fory/tests/metastring_resolver_test.go
+  h_e94f2b5704cbef 22,26
+go/fory/tests/row_xlang/row_xlang_main.go
+  h_e94f2b5704cbef 30
+go/fory/tests/xlang/xlang_test_main.go
+  h_e94f2b5704cbef 28-30
+go/fory/threadsafe/fory.go
+  h_e94f2b5704cbef 27
+go/fory/threadsafe/fory_test.go
+  h_e94f2b5704cbef 27
+go/fory/type_def.go
+  h_e94f2b5704cbef 27
+go/fory/type_def_test.go
+  h_e94f2b5704cbef 26-27
+go/fory/type_resolver.go
+  h_e94f2b5704cbef 29-31
+go/fory/type_resolver_test.go
+  h_e94f2b5704cbef 24
+go/fory/type_test.go
+  h_e94f2b5704cbef 24-25
+go/fory/types.go
+  h_e94f2b5704cbef 458,495,498
+integration_tests/grpc_tests/go/generated/grpc_fdl/doc.go
+  h_e94f2b5704cbef 24
+integration_tests/grpc_tests/go/go.mod
+  h_e94f2b5704cbef 23,35
+integration_tests/idl_tests/go/go.mod
+  h_e94f2b5704cbef 22,26
+integration_tests/idl_tests/go/idl_roundtrip_test.go
+  h_e94f2b5704cbef 27-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9d436723bb9b48e1cd3777742859f441576ebb54",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

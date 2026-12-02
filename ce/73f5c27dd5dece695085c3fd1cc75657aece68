@@ -1,0 +1,30 @@
+integration_tests/android_tests/src/main/java/org/apache/fory/android/AndroidForyRuntimeScenarios.java
+  h_e94f2b5704cbef 93
+integration_tests/idl_tests/javascript/roundtrip.ts
+  h_e94f2b5704cbef 130-132
+java/fory-core/src/main/java/org/apache/fory/serializer/UnionSerializer.java
+  h_e94f2b5704cbef 590-597
+java/fory-core/src/main/java/org/apache/fory/type/ScalaTypes.java
+  h_e94f2b5704cbef 22-23,144-153
+java/fory-core/src/main/resources/META-INF/native-image/org.apache.fory/fory-core/native-image.properties
+  h_e94f2b5704cbef 291,303-304
+java/fory-core/src/test/java/org/apache/fory/serializer/AndroidDynamicFeatureTest.java
+  h_e94f2b5704cbef 180-181
+java/fory-core/src/test/java/org/apache/fory/serializer/UnionSerializerTest.java
+  h_e94f2b5704cbef 275-309
+python/pyfory/tests/test_union.py
+  h_e94f2b5704cbef 248-282
+python/pyfory/union.py
+  h_e94f2b5704cbef 137-138,141,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ce73f5c27dd5dece695085c3fd1cc75657aece68",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

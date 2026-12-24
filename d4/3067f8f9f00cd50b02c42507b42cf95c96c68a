@@ -1,0 +1,26 @@
+java/fory-core/src/main/java/org/apache/fory/serializer/ReplaceResolveSerializer.java
+  s_917446c99daabe::t_1c347200b3c413 317
+  s_917446c99daabe::t_08741de5f3deb6 327-332
+java/fory-core/src/test/java/org/apache/fory/serializer/FinalFieldReplaceResolveSerializerTest.java
+  s_917446c99daabe::t_08741de5f3deb6 207-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d43067f8f9f00cd50b02c42507b42cf95c96c68a",
+  "prompts": {},
+  "sessions": {
+    "s_917446c99daabe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268c3-15f1-7a42-9f97-61cedd1833b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08741de5f3deb6": 5,
+    "t_1c347200b3c413": 5
+  }
+}

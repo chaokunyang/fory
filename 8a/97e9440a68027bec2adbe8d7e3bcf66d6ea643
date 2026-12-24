@@ -1,0 +1,27 @@
+java/fory-core/src/main/java/org/apache/fory/codegen/CodeGenerator.java
+  s_c3800763849f40::t_76f1cd6ff521f5 184,186-187,189-194,196-197,199-210,214
+java/fory-core/src/test/java/org/apache/fory/codegen/CodeGeneratorTest.java
+  s_c3800763849f40::t_ccc799f8787c4b 152-153,158-159
+  s_c3800763849f40::t_0b582799869a9b 31-32,34,37-38,41,141-151,154-157,160-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8a97e9440a68027bec2adbe8d7e3bcf66d6ea643",
+  "prompts": {},
+  "sessions": {
+    "s_c3800763849f40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2513b-fefa-72c3-a900-f67a71415cc4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b582799869a9b": 5,
+    "t_76f1cd6ff521f5": 5,
+    "t_ccc799f8787c4b": 5
+  }
+}

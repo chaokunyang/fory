@@ -1,0 +1,37 @@
+java/fory-core/src/main/java/org/apache/fory/serializer/FieldGroups.java
+  s_917446c99daabe::t_001f1aeb7bd3bc 31,207-210,213-220,235-240
+  s_917446c99daabe::t_bc6403b7dde98e 32,206
+  s_917446c99daabe::t_d6399567085fc9 211-212
+java/fory-core/src/main/java/org/apache/fory/builder/BaseObjectCodecBuilder.java
+  s_917446c99daabe::t_001f1aeb7bd3bc 745-747,749-765,771-774,1035-1036,1083-1084
+  s_917446c99daabe::t_1c22565984d05f 766-770
+  s_917446c99daabe::t_d6399567085fc9 748,1034
+java/fory-core/src/test/java/org/apache/fory/serializer/FinalFieldReplaceResolveSerializerTest.java
+  s_917446c99daabe::t_1c22565984d05f 187-193
+  s_917446c99daabe::t_bc6403b7dde98e 33-34,45,71-77,155-186,194-204
+  s_917446c99daabe::t_bbe2e6832ead91 205
+docs/specification/java_serialization_spec.md
+  s_917446c99daabe::t_d6399567085fc9 809-814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1f02877fabc1fcece776c6d4067f5df075a535b4",
+  "prompts": {},
+  "sessions": {
+    "s_917446c99daabe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268c3-15f1-7a42-9f97-61cedd1833b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_001f1aeb7bd3bc": 5,
+    "t_1c22565984d05f": 5,
+    "t_bc6403b7dde98e": 5,
+    "t_d6399567085fc9": 5
+  }
+}

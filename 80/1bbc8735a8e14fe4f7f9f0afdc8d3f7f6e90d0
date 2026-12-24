@@ -1,0 +1,37 @@
+java/fory-core/src/main/java/org/apache/fory/serializer/ObjectStreamSerializer.java
+  s_917446c99daabe::t_d1d0299fa011bd 413,445
+java/fory-core/src/test/java/org/apache/fory/serializer/FinalFieldReplaceResolveSerializerTest.java
+  s_917446c99daabe::t_d1d0299fa011bd 32,34,40,91-114,247-267
+  s_105dbaee84265e::t_88687e844cc92e 268
+java/fory-core/src/main/java/org/apache/fory/builder/BaseObjectCodecBuilder.java
+  s_917446c99daabe::t_d1d0299fa011bd 748-754
+  s_105dbaee84265e::t_e2e2d90922d9ae 747
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "801bbc8735a8e14fe4f7f9f0afdc8d3f7f6e90d0",
+  "prompts": {},
+  "sessions": {
+    "s_105dbaee84265e": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "90b1d6e2-f990-4452-af5c-6edd1a282ac4",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    },
+    "s_917446c99daabe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268c3-15f1-7a42-9f97-61cedd1833b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_168965b88e66bd": 5,
+    "t_d1d0299fa011bd": 5
+  }
+}

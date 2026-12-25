@@ -1,0 +1,24 @@
+.github/workflows/ci.yml
+  s_09da09aec954df::t_ffe010ee757afa 537-538,598,1141
+  s_09da09aec954df::t_3e9064f73555c9 235-236,539-541,758-759
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e8d73a7c969dfd9f5ca8a4feb175c2a4feeec1e6",
+  "prompts": {},
+  "sessions": {
+    "s_09da09aec954df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab2e-7707-7aa1-a138-3387da0a50e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e9064f73555c9": 1,
+    "t_ffe010ee757afa": 1
+  }
+}

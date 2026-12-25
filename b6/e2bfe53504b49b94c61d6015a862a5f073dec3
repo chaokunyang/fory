@@ -1,0 +1,23 @@
+rust/fory-core/src/meta/meta_string.rs
+  s_09da09aec954df::t_8debb2c25254da 608-621
+  s_09da09aec954df::t_cec3c3944366ad 622-623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b6e2bfe53504b49b94c61d6015a862a5f073dec3",
+  "prompts": {},
+  "sessions": {
+    "s_09da09aec954df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab2e-7707-7aa1-a138-3387da0a50e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8debb2c25254da": 1
+  }
+}
